@@ -105,13 +105,6 @@ model.eval()
 - Formato de anotaciones: [por ejemplo: COCO JSON]
 - División: [por ejemplo: entrenamiento / validación / prueba]
 
-## Resultados
-
-| Métrica | Valor |
-|---|---|
-| mAP@0.5 | [valor] |
-| Precisión | [valor] |
-| Recall | [valor] |
 
 Los videos con las detecciones se encuentran en la carpeta `escena/`.
 
